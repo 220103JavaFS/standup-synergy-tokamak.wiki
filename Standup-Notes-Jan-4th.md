@@ -6,6 +6,7 @@ Yesterday I went through orientation, and learned and reviewed about the Softwar
 ### Edwin
 ### Berhe
 ### Roger
+I went through the class and spend some time getting all the programs running, then I played outside with my dog for a bit
 
 
 
