@@ -10,7 +10,7 @@ command and was able to complete the installation.
 ### Edwin
 ### Berhe
 Yesterday, I attended to Orientation, then completed on boarding processes. After that I installed JDK, Git, VS code. 
-Today, I'm going to practice with my group how to clone and connect with my scrum team.
+
 ### Roger
 I went through the class and spend some time getting all the programs running, then I played outside with my dog for a bit
 
@@ -26,6 +26,7 @@ Today I will be meeting with my Scrum team to elect a master and begin our work
 using GIT. 
 ### Edwin
 ### Berhe
+Today, I'm going to practice with my group how to clone and connect with my scrum team.
 ### Roger
 Getting used to Github again and the commands 
 # Blockers
