@@ -9,6 +9,7 @@ but ran into a blocker with the extraction. The file names were too long and I h
 command and was able to complete the installation.
 ### Edwin
 ### Berhe
+Yesterday, I attended to Orientation, then completed on boarding processes. After that I installed JDK....
 ### Roger
 I went through the class and spend some time getting all the programs running, then I played outside with my dog for a bit
 
