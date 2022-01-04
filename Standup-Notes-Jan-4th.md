@@ -4,9 +4,13 @@ Yesterday I went through orientation, and learned and reviewed about the Softwar
 ### Merry
 Yesterday, I completed orientation. Completed paperwork in ADP, set up login for Revature email. I attended the SDLC lecture and took notes. I set up the environment and reviewed class notes. 
 ### Matthew
+Yesterday I attended the orientation meeting, followed by a lecture on SDLC. After the lecture I installed the required programs, 
+but ran into a blocker with the extraction. The file names were too long and I had to lookup a solution. I found the correct
+command and was able to complete the installation.
 ### Edwin
 ### Berhe
 ### Roger
+I went through the class and spend some time getting all the programs running, then I played outside with my dog for a bit
 
 
 
@@ -16,9 +20,12 @@ I will learn and review using Git and meet with my Scrum Team
 ### Merry
 I will learn about Git, assigned to a team, will meet my team to create a team name and set up our repository. 
 ### Matthew
+Today I will be meeting with my Scrum team to elect a master and begin our work
+using GIT. 
 ### Edwin
 ### Berhe
 ### Roger
+Getting used to Github again and the commands 
 # Blockers
 ### Joel
 None
