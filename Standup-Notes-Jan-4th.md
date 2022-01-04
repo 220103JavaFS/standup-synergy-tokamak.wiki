@@ -18,6 +18,7 @@ I will learn and review using Git and meet with my Scrum Team
 ### Edwin
 ### Berhe
 ### Roger
+Getting used to Github again and the commands 
 # Blockers
 ### Joel
 None
