@@ -8,6 +8,7 @@ Yesterday I attended the orientation meeting, followed by a lecture on SDLC. Aft
 but ran into a blocker with the extraction. The file names were too long and I had to lookup a solution. I found the correct
 command and was able to complete the installation.
 ### Edwin
+Attended Orientation and class.
 ### Berhe
 Yesterday, I attended to Orientation, then completed on boarding processes. After that I installed JDK, Git, VS code. 
 
@@ -25,6 +26,7 @@ I will learn about Git, assigned to a team, will meet my team to create a team n
 Today I will be meeting with my Scrum team to elect a master and begin our work
 using GIT. 
 ### Edwin
+Git and Java
 ### Berhe
 Today, I'm going to practice with my group how to clone and connect with my scrum team.
 ### Roger
@@ -33,8 +35,12 @@ Getting used to Github again and the commands
 ### Joel
 None
 ### Merry
-none
+None
 ### Matthew
+None
 ### Edwin
+None
 ### Berhe
+None
 ### Roger
+None
