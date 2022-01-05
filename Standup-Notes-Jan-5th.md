@@ -23,9 +23,9 @@ Today I plan to continue attending lectures and follow along with coding exercie
 ### Matthew
 I will start the new project and learn some more Java.
 ### Edwin
-
+Learn more Java and attend lectures
 ### Berhe
-
+Learn more Java and attend lectures
 ### Roger
 Start project, learn and review about Java
 
@@ -38,7 +38,7 @@ None
 ### Matthew
 I did realize I had installed the incorrect version of IntelliJ and had to reinstall it. 
 ### Edwin
-
+Git Issues
 ### Berhe
 None
 ### Roger
