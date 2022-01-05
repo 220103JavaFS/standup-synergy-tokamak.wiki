@@ -4,14 +4,13 @@ Meet with Scrum group, learned and reviewed about Git and Java concepts, I did s
 ### Merry
 
 ### Matthew
-Yesterday I met with my scrum group. I did realize I had installed the incorrect version of IntelliJ and had to reinstall it. 
 
 ### Edwin
 
 ### Berhe
-
+Git, Java language, met with scrum group, did some Java practice
 ### Roger
-
+Meet with class, Met with scrum group, Java and Git
 
 
 # Today
@@ -19,14 +18,14 @@ Yesterday I met with my scrum group. I did realize I had installed the incorrect
 Learn and review more Java and potentially start the project
 ### Merry
 
-### Matthew
-Today I will start the new project and learn some more Java.
+### Matthew Start 
+
 ### Edwin
 
 ### Berhe
 
 ### Roger
-
+Start project, learn and review about Java
 
 
 # Blockers
@@ -35,11 +34,11 @@ None
 ### Merry
 
 ### Matthew
-None for me other then intellij which I solved.
+None
 ### Edwin
 
 ### Berhe
-
+None
 ### Roger
-
+None
 
