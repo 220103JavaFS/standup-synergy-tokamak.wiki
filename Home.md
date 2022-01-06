@@ -2,3 +2,4 @@
 ## Week 1
 * [January 4th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-4th)
 * [January 5th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-5th)
+* [January 6th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-6th)
