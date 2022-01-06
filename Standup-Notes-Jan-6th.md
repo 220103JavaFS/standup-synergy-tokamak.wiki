@@ -9,14 +9,16 @@ I started project 0 and got a basic profile built for a person to be entered int
 
 ### Edwin
 01062022
-* We talk about our first project assignment, project 0.
-* Lecture about Java Methods, Variables, and Objects.
-* Also, Tim made some examples of how to use objects on java.
-
-* Today we continue learning about objects in java.
+We talk about our first project assignment, project 0.
+Lecture about Java Methods, Variables, and Objects.
+Also, Tim made some examples of how to use objects on java.
+I was having issues with git-bash went I tried to push my changes to the team repository, and I solved this by creating an ssh-key and using it instead of HTTP.
+Today we continue learning about objects in java.
 
 
 ### Berhe
+Yesterday,
+I met with my scrum teamI, took some short notes, and I practiced some java code, especially using super and this keywords.
 
 ### Roger
 Yesterday we learned some new Java topics with constructors. I downloaded everything I needed for Project 0. I started my project, finished the login and sign up parts of it. 
@@ -34,6 +36,7 @@ I hope to learn more about java and try to get the database running for my proje
 ### Edwin
 
 ### Berhe
+Today, I’m going to take notes on today’s lecture.
 
 ### Roger
 Today Im hoping to work more with java and do more of my project my goal is to finish the math part of my project with.
@@ -54,3 +57,6 @@ The only blocker I had was dealing with databases. As I haven't worked with them
 
 ### Roger
 Never worked with databases so i'm going to wait for when we learn about it next week.
+
+
+
