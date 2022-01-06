@@ -8,7 +8,6 @@ I attended a webinar on open enrollment for my benefits, and then a lecture on o
 I started project 0 and got a basic profile built for a person to be entered into the system. 
 
 ### Edwin
-01062022
 We talk about our first project assignment, project 0.
 Lecture about Java Methods, Variables, and Objects.
 Also, Tim made some examples of how to use objects on java.
