@@ -6,3 +6,4 @@
 * [January 7th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-7th)
 
 ## Week 2
+* [January 10th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-10th)
