@@ -9,3 +9,5 @@
 * [January 10th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-10th)
 * [January 11th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-11th)
 * [January 12th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-12th)
+* [January 13th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-13th)
+* [January 14th]()
