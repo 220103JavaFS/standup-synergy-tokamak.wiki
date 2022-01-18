@@ -13,7 +13,7 @@
 * [January 14th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-14th)
 
 ## Week 2
-* [January 18th]()
+* [January 18th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-18th)
 * [January 19th]()
 * [January 20th]()
 * [January 21th]()
