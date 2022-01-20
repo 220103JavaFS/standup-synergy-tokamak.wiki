@@ -26,7 +26,7 @@ During the work on this project I wish I had kept a more standard practice. Ther
 ### Edwin
 It was hard initially because I didn't know how to put all this that we see in training; if I had to do everything from scratch, I would use a different approach because I had to change the tables when I was designing the DB several times.
 
-A good practice for my next project would be to write down everything I what to do, the functionalities, and the DataBase design.
+A good practice for my next project would be to write down everything that I need to do, the functionalities, and the DataBase design.
 
 This project helped me better understand the concepts we see in the lectures and how to apply everything that we learned during training.
 
