@@ -30,6 +30,8 @@ During the work on this project I wish I had kept a more standard practice. Ther
 
 ### Berhe
 
+Generally, I was satisfied with the state of my project 0 that I implemented enough functionality allowing users to register their information, apply for new accounts, making deposit, making transfer, withdraw their money as if they have such an amount and view their personal information and their account balance. I think the DAO was also nice. My database structure was also clear and more related to what I was supposed to do.
+One thing I would do was with the session, because after I logged in once I don’t have to put my information manually. I had to access it directly from the session value. Additionally, my password decryption wasn’t working.
 
 
 
