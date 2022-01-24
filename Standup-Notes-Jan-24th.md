@@ -6,6 +6,7 @@ Friday, attended training, we were introduced to project 1 and met with project 
 ### Matthew
 Last week I attended training and learned about javascript. 
 ### Edwin
+Last Friday, I attended training and prepared an operational plan for project 1.
 
 ### Berhe
 
@@ -22,7 +23,7 @@ Will attend training, qc, and work on project 1.
 ### Matthew
 Today I will attend Q&A as well as hope to start the project.
 ### Edwin
-
+Attend to training and take the QC.
 ### Berhe
 
 ### Roger
@@ -38,6 +39,7 @@ none
 ### Matthew
 none
 ### Edwin
+none
 
 ### Berhe
 
