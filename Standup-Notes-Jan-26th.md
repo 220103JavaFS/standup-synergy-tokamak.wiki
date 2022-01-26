@@ -49,6 +49,15 @@ Do you believe that this session was useful for your project? Why or why not:
 It is a lot helpful because the skilled partner helps you to understand what you don't get from the lectures and training.
 
 ### Berhe
+I attended a 1 on 1 meeting. I worked on my project1 with my partner Merry.
+Pair-programing: Merry
+Time spent as navigator: some of the time
+Time spent as polit: most of the time
+What did you work on: TDD (DAO and Service layers) and implementation of some of the service layer and DAO methods.
+What did you learn as a navigator? It is easier to notice bugs while navigating.
+What did you learn as a pilot? I did not learn more when I was a pilot.
+Do you believe that this session was useful for your project? Why or why not: 
+It is a lot helpful because the skilled partner helps you to understand what you don't get from the lectures and training.
 
 ### Roger
 Yesterday i did my one-on-one and working with matt on our project with paired programming 
@@ -59,8 +68,6 @@ What did you work on: we worked on our userDAO userDAOImp and our userTest
 What did you learn as a navigator: its easier to notice bugs while navigating
 What did you learn as a pilot: I did not really learn anything new as pilot
 Do you believe that this session was useful for your project? Why or why not: Yes we got a lot of work done working in this method
-
-
 
 
 # Today
@@ -76,7 +83,7 @@ Today I will be attending another lecture and would like to start on our other D
 Attend training.
 
 ### Berhe
-
+I'm going to attend training.
 ### Roger
 Attend the lecture and do some more of project 1
 
@@ -92,7 +99,7 @@ We had an issue where the ID was incrementing between tests. We never figured it
 ### Edwin
 none
 ### Berhe
-
+none
 ### Roger
 none
 
