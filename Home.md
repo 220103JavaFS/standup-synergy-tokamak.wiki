@@ -24,4 +24,6 @@
 * [January 24th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-24th)
 * [January 25th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-25th)
 * [January 26th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-26th)
+* [January 27th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-27th)
+* [January 28th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-28th)
 
