@@ -27,3 +27,5 @@
 * [January 27th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-27th)
 * [January 28th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-28th)
 
+## Week 5
+* [January 31th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-31th)
