@@ -29,3 +29,4 @@
 
 ## Week 5
 * [January 31th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Jan-31th)
+* [February 1st](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-1st)
