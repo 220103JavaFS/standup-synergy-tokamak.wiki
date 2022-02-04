@@ -5,8 +5,6 @@
 
 ### Matthew
 
-### Edwin
-
 ### Berhe
 
 ### Roger
@@ -20,8 +18,6 @@
 
 ### Matthew
 
-### Edwin
-
 ### Berhe
 
 ### Roger
@@ -34,8 +30,6 @@
 ### Merry
 
 ### Matthew
-
-### Edwin
 
 ### Berhe
 
