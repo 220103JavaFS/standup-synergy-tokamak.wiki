@@ -32,3 +32,10 @@
 * [February 1st](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-1st)
 * [February 2nd](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-2nd)
 * [February 4th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-4th)
+
+## Week 6
+* [February 7th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-7th)
+* [February 8th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-8th)
+* [February 9th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-9th)
+* [February 10th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-10th)
+* [February 11th](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Standup-Notes-Feb-11th)
