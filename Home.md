@@ -1,5 +1,6 @@
-# Project Reflections
+# Project Retrospectives
 * [Project 0](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Project-0-Reflections)
+* [Project 2](https://github.com/220103JavaFS/standup-synergy-tokamak/wiki/Project-2-Reflections)
 
 # Standup Notes
 ## Week 1
