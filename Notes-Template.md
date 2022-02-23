@@ -5,8 +5,6 @@
 
 ### Matthew
 
-### Berhe
-
 ### Roger
 
 
@@ -18,8 +16,6 @@
 
 ### Matthew
 
-### Berhe
-
 ### Roger
 
 
@@ -30,8 +26,6 @@
 ### Merry
 
 ### Matthew
-
-### Berhe
 
 ### Roger
 
